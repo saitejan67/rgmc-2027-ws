@@ -7,6 +7,16 @@
 
 ## Quick Start
 
+Clone with submodules (includes `cloudgripper-robot` CAD/electronics files):
+```bash
+git clone --recursive https://github.com/saitejan67/rgmc-2027-ws.git
+```
+
+If already cloned, pull submodules:
+```bash
+git submodule update --init --recursive
+```
+
 Activate the Python virtual environment:
 ```bash
 source ~/rgmc_2027_ws/.venv/bin/activate

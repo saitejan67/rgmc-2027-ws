@@ -1,0 +1,3 @@
+[submodule "cloudgripper-robot"]
+	path = cloudgripper-robot
+	url = https://github.com/cloudgripper/cloudgripper-robot.git
